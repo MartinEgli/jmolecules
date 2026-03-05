@@ -11,3 +11,8 @@ target/
 *.ipr
 *.iws
 .flattened-pom.xml
+
+# Local workspace files
+.vscode/
+.vs/
+Thumbs.db
